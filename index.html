@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>g</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:#fff;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    background:#111;
+}
+
+nav h1{
+    color:#00d9ff;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav ul li{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+nav ul li:hover{
+    color:#00d9ff;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.7), #0a0a0a),
+    url("https://images.unsplash.com/photo-1504198453319-5ce911bafcde");
+    background-size:cover;
+}
+
+.hero h2{
+    font-size:50px;
+    margin-bottom:20px;
+    animation:fadeIn 2s ease;
+}
+
+.hero p{
+    opacity:0.7;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:12px 25px;
+    background:#00d9ff;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#00aacc;
+}
+
+/* SEARCH BOX */
+.search{
+    background:#111;
+    padding:30px;
+    border-radius:20px;
+    margin-top:-80px;
+    width:80%;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.search input{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#111;
+    padding:20px;
+    border-radius:15px;
+    width:250px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 15px #00d9ff;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    margin-top:50px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <h1>✈️ AviaKassa</h1>
+    <ul>
+        <li>Bosh sahifa</li>
+        <li>Reyslar</li>
+        <li>Aloqa</li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h2>Arzon aviachipta toping</h2>
+    <p>Dunyo bo‘ylab sayohat qiling oson va tez</p>
+    <button class="btn">Qidirish</button>
+</section>
+
+<div class="search">
+    <input type="text" placeholder="Qayerdan">
+    <input type="text" placeholder="Qayerga">
+    <input type="date">
+    <input type="date">
+    <button class="btn">Topish</button>
+</div>
+
+<section class="cards">
+    <div class="card">
+        <h3>Istanbul</h3>
+        <p>300$ dan boshlab</p>
+    </div>
+    <div class="card">
+        <h3>Dubai</h3>
+        <p>250$ dan boshlab</p>
+    </div>
+    <div class="card">
+        <h3>Seoul</h3>
+        <p>500$ dan boshlab</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 AviaKassa. Barcha huquqlar himoyalangan</p>
+</footer>
+
+</body>
+</html>
